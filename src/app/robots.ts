@@ -3,7 +3,7 @@ import { MetadataRoute } from 'next';
 import { envConfigs } from '@/config';
 
 export default function robots(): MetadataRoute.Robots {
-  const appUrl = (envConfigs.app_url || 'https://trumpaivideo.homes').replace(
+  const appUrl = (envConfigs.app_url || 'https://galaxyai.homes').replace(
     /\/$/,
     ''
   );
@@ -12,7 +12,13 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/*?*q=', '/settings/*', '/activity/*', '/admin/*', '/api/*'],
+      disallow: [
+        '/*?*q=',
+        '/settings/*',
+        '/activity/*',
+        '/admin/*',
+        '/api/*',
+      ],
     },
     sitemap: `${appUrl}/sitemap.xml`,
   };

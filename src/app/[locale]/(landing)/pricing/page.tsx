@@ -1,7 +1,6 @@
-import { Check, CreditCard, LockKeyhole, Sparkles } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
-import { TrumpVideoPricing } from '@/shared/blocks/trump/pricing';
+import { GalaxyPricing } from '@/shared/blocks/galaxy/pricing';
 import { getMetadata } from '@/shared/lib/seo';
 import { getCurrentSubscription } from '@/shared/models/subscription';
 import { getUserInfo } from '@/shared/models/user';
@@ -10,11 +9,11 @@ import { Pricing as PricingType } from '@/shared/types/blocks/pricing';
 export const revalidate = 3600;
 
 export const generateMetadata = getMetadata({
-  title: 'Pricing — Trump AI Video Studio',
+  title: 'Pricing — GalaxyAI Membership',
   description:
-    'Choose a Trump AI Video plan and continue directly to Stripe Checkout. Paid plans only, with Google sign-in and one-click plan access.',
+    'Choose a paid GalaxyAI membership. Every plan opens directly on Stripe Checkout. There is no free tier and no payment-provider picker.',
   canonicalUrl: '/pricing',
-  imageUrl: '/trumpaivideo/og.jpg',
+  imageUrl: '/galaxy/og.jpg',
 });
 
 export default async function PricingPage({
@@ -40,58 +39,20 @@ export default async function PricingPage({
 
   return (
     <>
-      <section className="tv-page-hero">
-        <div className="tv-page-orbit" aria-hidden="true" />
-        <p className="tv-eyebrow">TrumpVideo plans</p>
-        <h1>Keep the idea moving.</h1>
+      <section className="gx-page-hero">
+        <div className="gx-page-orbit" aria-hidden="true" />
+        <p className="gx-eyebrow">GalaxyAI membership</p>
+        <h1>Build in a bigger orbit.</h1>
         <p>
-          Pick a monthly or annual plan, continue straight to Stripe, and sign
-          in with Google when you are ready to generate.
+          One membership across the GalaxyAI portfolio. Choose a plan, continue
+          straight to Stripe, then use Act to enter the Studio queue.
         </p>
-        <div className="tv-page-hero-points">
-          <span>
-            <LockKeyhole />
-            Google sign-in
-          </span>
-          <span>
-            <CreditCard />
-            Stripe checkout
-          </span>
-          <span>
-            <Sparkles />
-            No provider picker
-          </span>
-        </div>
       </section>
 
-      <TrumpVideoPricing
+      <GalaxyPricing
         section={section}
         currentSubscription={currentSubscription}
       />
-
-      <section className="tv-pricing-note">
-        <div>
-          <h2>What happens after checkout?</h2>
-          <p>
-            Return to the studio, sign in with Google, and generate. The site
-            verifies your active plan first, then opens the video queue.
-          </p>
-        </div>
-        <ul>
-          <li>
-            <Check />
-            Plan access tied to your Google account
-          </li>
-          <li>
-            <Check />
-            Billing history inside your account
-          </li>
-          <li>
-            <Check />
-            Cancel from billing at any time
-          </li>
-        </ul>
-      </section>
     </>
   );
 }

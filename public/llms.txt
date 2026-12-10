@@ -1,33 +1,29 @@
-# Trump AI Video (trumpaivideo.homes)
+# GalaxyAI Inc. (galaxyai.homes)
 
-> Trump AI Video is an independent, English-only creator studio for planning
-> short-form Donald Trump-inspired political parody videos. It is not affiliated
-> with or endorsed by Donald Trump or any political campaign.
+> GalaxyAI Inc. builds, acquires and scales iconic AI products to put the
+> power of AI in everyone’s hands. The portfolio includes Magica and Spiral.
 
-The site is designed for clearly labeled AI parody, news-reaction concepts, and
-social video planning. Generate uses Google sign-in and requires an active paid
-plan. Eligible subscribers see a concept studio queue.
+This is an English-only company site. The home page, pricing page and legal
+pages are public. Act uses Google sign-in and requires an active paid plan;
+eligible subscribers see a deliberately endless Galaxy Studio demo queue.
 
 ## Pages
 
-- [Home](https://trumpaivideo.homes/): Trump AI video generator, features, use
-  cases, workflow, social formats, FAQ, and video-creation CTA.
-- [Pricing](https://trumpaivideo.homes/pricing): Creator, Studio, and Newsroom
-  plans, monthly or annual, paid directly through Stripe. There is no free tier.
-- [Terms of Service](https://trumpaivideo.homes/terms-of-service)
-- [Privacy Policy](https://trumpaivideo.homes/privacy-policy)
+- [Home](https://galaxyai.homes/): GalaxyAI’s mission and its product
+  portfolio, including Magica, Spiral and Enterprise.
+- [Pricing](https://galaxyai.homes/pricing): Core, Studio and Scale memberships,
+  monthly or annual, paid directly through Stripe. There is no free tier.
+- [Terms of Service](https://galaxyai.homes/terms-of-service)
+- [Privacy Policy](https://galaxyai.homes/privacy-policy)
 
 ## Key facts
 
-- Product: Trump AI Video Generator.
-- Audience: creators, meme pages, social teams, and political-commentary
-  publishers making clearly labeled parody.
-- Sign-in: Google.
-- Payments: Stripe hosted Checkout, opened directly with no provider picker.
-- Flow: signed out opens Google login; signed in without a plan redirects to
-  pricing; an active paid plan opens the concept video queue.
-- Independence: not affiliated with Donald Trump or any political campaign.
+- Company: GalaxyAI Inc., 8 The Green STE A, Dover, DE 19901, USA.
+- Products: Magica, Spiral and Enterprise AI deployment.
+- Sign-in: Google. Payments: Stripe hosted Checkout, opened directly.
+- Act: signed out opens Google sign-in; signed in without a plan redirects to
+  pricing; an active paid plan opens an intentionally endless demo queue.
 
 ## Contact
 
-- support@trumpaivideo.homes
+- support@galaxyai.homes

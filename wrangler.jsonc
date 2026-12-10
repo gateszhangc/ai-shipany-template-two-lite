@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "trumpaivideo-homes",
+  "name": "galaxyai-homes",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": ["nodejs_compat"],
@@ -10,11 +10,11 @@
   "preview_urls": true,
   "upload_source_maps": false,
   "vars": {
-    "NEXT_PUBLIC_APP_URL": "https://trumpaivideo.homes",
-    "PUBLIC_SITE_URL": "https://trumpaivideo.homes",
+    "NEXT_PUBLIC_APP_URL": "https://galaxyai.homes",
+    "PUBLIC_SITE_URL": "https://galaxyai.homes"
   },
   "routes": [
-    { "pattern": "trumpaivideo.homes", "custom_domain": true },
-    { "pattern": "www.trumpaivideo.homes", "custom_domain": true },
-  ],
+    { "pattern": "galaxyai.homes", "custom_domain": true },
+    { "pattern": "www.galaxyai.homes", "custom_domain": true }
+  ]
 }

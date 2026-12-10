@@ -1,6 +1,5 @@
 import '@/config/style/global.css';
 
-import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
@@ -33,18 +32,12 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const appUrl = envConfigs.app_url || '';
-  const requestHeaders = await headers();
-  const requestHost = requestHeaders.get('host') || '';
-  const isPreviewHost =
-    requestHost.endsWith('.workers.dev') ||
-    requestHost.startsWith('localhost') ||
-    requestHost.startsWith('127.0.0.1');
 
   return (
     <html lang={locale} suppressHydrationWarning>
       <head>
         <link rel="icon" href={envConfigs.app_favicon} />
-        <link rel="alternate icon" href="/trumpaivideo/favicon-32.png" />
+        <link rel="alternate icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         {locales
@@ -59,9 +52,9 @@ export default async function LocaleLayout({
           : null}
       </head>
       <body suppressHydrationWarning className="overflow-x-hidden">
-        <GoogleAnalytics measurementId={isPreviewHost ? '' : envConfigs.ga_id} />
+        <GoogleAnalytics measurementId={envConfigs.ga_id} />
         <NextTopLoader
-          color="#315DFF"
+          color="#0D99FF"
           initialPosition={0.08}
           crawlSpeed={200}
           height={3}

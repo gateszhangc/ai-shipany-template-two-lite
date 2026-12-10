@@ -6,17 +6,17 @@ import packageJson from '../../package.json';
 export type ConfigMap = Record<string, string>;
 
 export const envConfigs: ConfigMap = {
-  app_url: process.env.NEXT_PUBLIC_APP_URL ?? 'https://galaxyai.homes',
-  app_name: process.env.NEXT_PUBLIC_APP_NAME ?? 'GalaxyAI',
+  app_url: process.env.NEXT_PUBLIC_APP_URL ?? 'https://trumpaivideo.homes',
+  app_name: process.env.NEXT_PUBLIC_APP_NAME ?? 'Trump AI Video',
   app_description:
     process.env.NEXT_PUBLIC_APP_DESCRIPTION ??
-    'GalaxyAI Inc. builds, acquires and scales iconic AI products to put the power of AI in everyone’s hands.',
+    'Create short-form Donald Trump-inspired satire concepts with scenes, captions, and social video presets.',
   app_logo:
-    process.env.NEXT_PUBLIC_APP_LOGO ?? '/galaxy/logo-mark-512.png',
+    process.env.NEXT_PUBLIC_APP_LOGO ?? '/trumpaivideo/logo-mark-512.png',
   app_favicon:
-    process.env.NEXT_PUBLIC_APP_FAVICON ?? '/galaxy/favicon-256.png',
+    process.env.NEXT_PUBLIC_APP_FAVICON ?? '/trumpaivideo/favicon.svg',
   app_preview_image:
-    process.env.NEXT_PUBLIC_APP_PREVIEW_IMAGE ?? '/galaxy/og.jpg',
+    process.env.NEXT_PUBLIC_APP_PREVIEW_IMAGE ?? '/trumpaivideo/og.jpg',
   theme: process.env.NEXT_PUBLIC_THEME ?? 'default',
   appearance: process.env.NEXT_PUBLIC_APPEARANCE ?? 'light',
   locale: process.env.NEXT_PUBLIC_DEFAULT_LOCALE ?? 'en',

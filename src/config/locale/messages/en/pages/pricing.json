@@ -1,13 +1,13 @@
 {
   "page": {
     "title": "Pricing",
-    "description": "Choose a paid GalaxyAI membership and continue directly to Stripe Checkout.",
+    "description": "Choose a paid Trump AI Video plan and continue directly to Stripe Checkout.",
     "sections": {
       "pricing": {
         "id": "pricing",
         "name": "pricing",
-        "title": "GalaxyAI membership",
-        "description": "One paid membership across the GalaxyAI portfolio.",
+        "title": "Trump AI Video plans",
+        "description": "Paid access to the TrumpVideo creator studio.",
         "groups": [
           {
             "name": "monthly",
@@ -22,45 +22,45 @@
         ],
         "items": [
           {
-            "title": "Core",
-            "description": "For independent builders exploring what AI can take off their plate.",
+            "title": "Creator",
+            "description": "For solo creators turning headlines into fast, timely parody concepts.",
             "currency": "USD",
             "amount": 1900,
             "price": "$19",
             "unit": "/mo",
             "interval": "month",
-            "product_id": "galaxyai-core-monthly",
-            "product_name": "GalaxyAI Core membership (monthly)",
-            "plan_name": "Core",
+            "product_id": "trumpvideo-creator-monthly",
+            "product_name": "Trump AI Video Creator (monthly)",
+            "plan_name": "Creator",
             "payment_providers": ["stripe"],
             "credits": 0,
             "valid_days": 30,
             "group": "monthly",
             "tip": "Billed monthly through Stripe.",
             "button": {
-              "title": "Continue to Stripe"
+              "title": "Choose Creator"
             },
-            "features_title": "Inside Core",
+            "features_title": "Inside Creator",
             "features": [
-              "Access to GalaxyAI portfolio products",
-              "Personal workspace and billing history",
-              "Standard Galaxy Studio queue",
-              "New product previews as they ship",
+              "Short-form Trump parody concepts",
+              "9:16, 1:1 and 16:9 output presets",
+              "Caption-led video planning",
               "Google account sign-in",
+              "Billing history and cancellation",
               "Cancel anytime"
             ]
           },
           {
             "title": "Studio",
-            "description": "For people using AI every day across writing, research and product work.",
+            "description": "For creators posting political satire and reaction videos every day.",
             "label": "Most popular",
             "currency": "USD",
             "amount": 4900,
             "price": "$49",
             "unit": "/mo",
             "interval": "month",
-            "product_id": "galaxyai-studio-monthly",
-            "product_name": "GalaxyAI Studio membership (monthly)",
+            "product_id": "trumpvideo-studio-monthly",
+            "product_name": "Trump AI Video Studio (monthly)",
             "plan_name": "Studio",
             "payment_providers": ["stripe"],
             "credits": 0,
@@ -69,80 +69,80 @@
             "is_featured": true,
             "tip": "Billed monthly through Stripe.",
             "button": {
-              "title": "Continue to Stripe"
+              "title": "Choose Studio"
             },
-            "features_title": "Everything in Core, plus",
+            "features_title": "Everything in Creator, plus",
             "features": [
-              "Priority Galaxy Studio queue",
-              "Higher product usage limits",
-              "Early access to acquired products",
-              "Shared workspace presets",
+              "Priority video queue",
+              "More scene and caption presets",
+              "Global commentary formats",
+              "Reusable campaign concepts",
               "Priority product support",
               "Cancel anytime"
             ]
           },
           {
-            "title": "Scale",
-            "description": "For teams standardising how AI shows up across the whole company.",
+            "title": "Newsroom",
+            "description": "For teams coordinating multiple creators and daily reaction videos.",
             "currency": "USD",
             "amount": 9900,
             "price": "$99",
             "unit": "/mo",
             "interval": "month",
-            "product_id": "galaxyai-scale-monthly",
-            "product_name": "GalaxyAI Scale membership (monthly)",
-            "plan_name": "Scale",
+            "product_id": "trumpvideo-newsroom-monthly",
+            "product_name": "Trump AI Video Newsroom (monthly)",
+            "plan_name": "Newsroom",
             "payment_providers": ["stripe"],
             "credits": 0,
             "valid_days": 30,
             "group": "monthly",
             "tip": "Billed monthly through Stripe.",
             "button": {
-              "title": "Continue to Stripe"
+              "title": "Choose Newsroom"
             },
             "features_title": "Everything in Studio, plus",
             "features": [
-              "Team-ready workspace access",
-              "Highest product usage limits",
-              "Dedicated onboarding session",
-              "Enterprise product briefings",
+              "Team-ready creator workflow",
+              "Highest priority video queue",
+              "Shared concept library",
+              "Campaign reaction planning",
               "Named support channel",
               "Cancel anytime"
             ]
           },
           {
-            "title": "Core",
-            "description": "For independent builders exploring what AI can take off their plate.",
+            "title": "Creator",
+            "description": "For solo creators turning headlines into fast, timely parody concepts.",
             "currency": "USD",
             "amount": 18000,
             "price": "$15",
             "original_price": "$19",
             "unit": "/mo",
             "interval": "year",
-            "product_id": "galaxyai-core-annual",
-            "product_name": "GalaxyAI Core membership (annual)",
-            "plan_name": "Core",
+            "product_id": "trumpvideo-creator-annual",
+            "product_name": "Trump AI Video Creator (annual)",
+            "plan_name": "Creator",
             "payment_providers": ["stripe"],
             "credits": 0,
             "valid_days": 365,
             "group": "annual",
             "tip": "$180 billed annually through Stripe.",
             "button": {
-              "title": "Continue to Stripe"
+              "title": "Choose Creator"
             },
-            "features_title": "Inside Core",
+            "features_title": "Inside Creator",
             "features": [
-              "Access to GalaxyAI portfolio products",
-              "Personal workspace and billing history",
-              "Standard Galaxy Studio queue",
-              "New product previews as they ship",
+              "Short-form Trump parody concepts",
+              "9:16, 1:1 and 16:9 output presets",
+              "Caption-led video planning",
               "Google account sign-in",
+              "Billing history and cancellation",
               "Cancel anytime"
             ]
           },
           {
             "title": "Studio",
-            "description": "For people using AI every day across writing, research and product work.",
+            "description": "For creators posting political satire and reaction videos every day.",
             "label": "Most popular",
             "currency": "USD",
             "amount": 46800,
@@ -150,8 +150,8 @@
             "original_price": "$49",
             "unit": "/mo",
             "interval": "year",
-            "product_id": "galaxyai-studio-annual",
-            "product_name": "GalaxyAI Studio membership (annual)",
+            "product_id": "trumpvideo-studio-annual",
+            "product_name": "Trump AI Video Studio (annual)",
             "plan_name": "Studio",
             "payment_providers": ["stripe"],
             "credits": 0,
@@ -160,44 +160,44 @@
             "is_featured": true,
             "tip": "$468 billed annually through Stripe.",
             "button": {
-              "title": "Continue to Stripe"
+              "title": "Choose Studio"
             },
-            "features_title": "Everything in Core, plus",
+            "features_title": "Everything in Creator, plus",
             "features": [
-              "Priority Galaxy Studio queue",
-              "Higher product usage limits",
-              "Early access to acquired products",
-              "Shared workspace presets",
+              "Priority video queue",
+              "More scene and caption presets",
+              "Global commentary formats",
+              "Reusable campaign concepts",
               "Priority product support",
               "Cancel anytime"
             ]
           },
           {
-            "title": "Scale",
-            "description": "For teams standardising how AI shows up across the whole company.",
+            "title": "Newsroom",
+            "description": "For teams coordinating multiple creators and daily reaction videos.",
             "currency": "USD",
             "amount": 94800,
             "price": "$79",
             "original_price": "$99",
             "unit": "/mo",
             "interval": "year",
-            "product_id": "galaxyai-scale-annual",
-            "product_name": "GalaxyAI Scale membership (annual)",
-            "plan_name": "Scale",
+            "product_id": "trumpvideo-newsroom-annual",
+            "product_name": "Trump AI Video Newsroom (annual)",
+            "plan_name": "Newsroom",
             "payment_providers": ["stripe"],
             "credits": 0,
             "valid_days": 365,
             "group": "annual",
             "tip": "$948 billed annually through Stripe.",
             "button": {
-              "title": "Continue to Stripe"
+              "title": "Choose Newsroom"
             },
             "features_title": "Everything in Studio, plus",
             "features": [
-              "Team-ready workspace access",
-              "Highest product usage limits",
-              "Dedicated onboarding session",
-              "Enterprise product briefings",
+              "Team-ready creator workflow",
+              "Highest priority video queue",
+              "Shared concept library",
+              "Campaign reaction planning",
               "Named support channel",
               "Cancel anytime"
             ]

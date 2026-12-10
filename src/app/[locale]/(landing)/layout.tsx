@@ -1,20 +1,20 @@
-import '@/config/style/galaxy.css';
+import '@/config/style/trump.css';
 
 import { ReactNode } from 'react';
 
 import {
-  GalaxyFooter,
-  GalaxyHeader,
-  GalaxyQueueOverlay,
-} from '@/shared/blocks/galaxy/site';
+  TrumpVideoFooter,
+  TrumpVideoHeader,
+  TrumpVideoQueueOverlay,
+} from '@/shared/blocks/trump/site';
 
 export default function LandingLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="gx-shell">
-      <GalaxyHeader />
-      <main className="gx-main">{children}</main>
-      <GalaxyFooter />
-      <GalaxyQueueOverlay />
+    <div className="tv-shell">
+      <TrumpVideoHeader />
+      <main className="tv-main">{children}</main>
+      <TrumpVideoFooter />
+      <TrumpVideoQueueOverlay />
     </div>
   );
 }

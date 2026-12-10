@@ -50,6 +50,15 @@ export async function proxy(request: NextRequest) {
   intlResponse.headers.set('x-pathname', request.nextUrl.pathname);
   intlResponse.headers.set('x-url', request.url);
 
+  const requestHost = request.nextUrl.hostname;
+  if (
+    requestHost.endsWith('.workers.dev') ||
+    requestHost === 'localhost' ||
+    requestHost === '127.0.0.1'
+  ) {
+    intlResponse.headers.set('X-Robots-Tag', 'noindex, nofollow');
+  }
+
   // Remove Set-Cookie from public pages to allow caching
   // We exclude admin, settings, activity, and auth pages from this behavior
   if (

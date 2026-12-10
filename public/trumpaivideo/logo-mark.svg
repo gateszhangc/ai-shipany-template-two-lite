@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Trump AI Video mark">
+  <defs>
+    <linearGradient id="a" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff5b64"/>
+      <stop offset="1" stop-color="#d92536"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#111731"/>
+  <path fill="url(#a)" d="m256 58 49.2 123.5 132.3 10.9-100.6 87.1 30.1 129.5L256 336.5 144.99 409 175.1 279.5 74.5 192.4l132.3-10.9L256 58Z"/>
+  <path d="M214 190.8 358 284l-144 93.2V190.8Z" fill="#fff"/>
+</svg>

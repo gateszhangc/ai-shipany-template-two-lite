@@ -5,24 +5,24 @@ import { getMetadata } from '@/shared/lib/seo';
 export const revalidate = 3600;
 
 export const generateMetadata = getMetadata({
-  title: 'Privacy Policy — GalaxyAI Inc.',
+  title: 'Privacy Policy — Trump AI Video',
   description:
-    'How galaxyai.homes handles Google account data, Stripe billing and membership information.',
+    'How trumpaivideo.homes handles Google account data, Stripe billing and plan information.',
   canonicalUrl: '/privacy-policy',
 });
 
 const sections = [
   [
     '1. The short version',
-    'GalaxyAI collects only the account, membership and billing information needed to operate this website. We do not sell personal information. Checkout card details are handled by Stripe and never reach our servers.',
+    'Trump AI Video collects only the account, plan, and billing information needed to operate this website. We do not sell personal information. Card details are handled by Stripe and never reach our servers.',
   ],
   [
     '2. Website accounts',
-    'When you sign in with Google, we receive the account details Google shares, such as your name, email address and profile picture. We store those details with your session and subscription state so the site can recognise your account, confirm an active plan and show the correct billing information.',
+    'When you sign in with Google, we receive the account details Google shares, such as your name, email address, and profile picture. We store those details with your session and subscription state so the site can recognize your account, confirm an active plan, and show the correct billing information.',
   ],
   [
-    '3. The Act queue',
-    'Act checks whether you are signed in and whether your account has an active membership. It does not send product prompts or confidential work to the queue. The queue shown on this site is a deliberately endless interface demonstration.',
+    '3. The video queue',
+    'Generate checks whether you are signed in and whether your account has an active paid plan. It does not send prompt text or confidential work to the queue. The queue shown on this site is a concept interface demonstration.',
   ],
   [
     '4. Payments',
@@ -38,7 +38,7 @@ const sections = [
   ],
   [
     '7. Contact',
-    'For access, correction or deletion requests, email support@galaxyai.homes.',
+    'For access, correction, or deletion requests, email support@trumpaivideo.homes.',
   ],
 ] as const;
 
@@ -51,13 +51,13 @@ export default async function PrivacyPolicyPage({
   setRequestLocale(locale);
 
   return (
-    <article className="gx-legal-page">
-      <header className="gx-legal-head">
-        <p className="gx-eyebrow">Legal</p>
+    <article className="tv-legal-page">
+      <header className="tv-legal-head">
+        <p className="tv-eyebrow">Legal</p>
         <h1>Privacy Policy</h1>
-        <p className="gx-legal-updated">Last updated: 13 November 2026</p>
+        <p className="tv-legal-updated">Last updated: 10 December 2026</p>
       </header>
-      <div className="gx-legal-body">
+      <div className="tv-legal-body">
         {sections.map(([title, body]) => (
           <section key={title}>
             <h2>{title}</h2>
@@ -65,9 +65,12 @@ export default async function PrivacyPolicyPage({
           </section>
         ))}
       </div>
-      <p className="gx-legal-contact">
+      <p className="tv-legal-contact">
         Questions? Email{' '}
-        <a href="mailto:support@galaxyai.homes">support@galaxyai.homes</a>.
+        <a href="mailto:support@trumpaivideo.homes">
+          support@trumpaivideo.homes
+        </a>
+        .
       </p>
     </article>
   );
